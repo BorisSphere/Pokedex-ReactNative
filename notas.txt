@@ -1,0 +1,25 @@
+COMANDO PARA REACT NATIVE
+npx create-expo-app@latest   =>Creamos un app
+
+Npm run android
+Npm run iOS
+Npm run web
+
+scrollwiew -> view -> text -> inputtext -> button
+
+
+npm install styled-components
+
+*cuando pones parentesis en el nombre de la carpeta, estas indicando que es un layout que va a envolver otras pantallas
+
+comprn => snippet para crear componentes rapidos
+
+https://oblador.github.io/react-native-vector-icons/  para iconos en expo, ya viene instalado
+
+Presionar la R para recargar la app en android o ios
+
+npx expo install expo-linear-gradient
+
+npm i @tanstack/react-query  tankstack query => sirve para optimizar las consultas 
+
+npm i tinycolor2
